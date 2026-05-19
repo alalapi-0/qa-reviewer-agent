@@ -1,0 +1,18 @@
+# 文件职责映射（模板）
+# 各 Agent 在 Round 01+ 中维护自己目标仓库的副本
+
+version: "0.1"
+repo_root: "."
+entries:
+  - path: "README.md"
+    role: documentation
+    owner: docs_governor
+  - path: "src/"
+    role: application_code
+    owner: backend_engineer
+  - path: "prompts/"
+    role: agent_prompts
+    owner: ai_prompt_engineer
+  - path: "protocols/"
+    role: agent_protocol
+    owner: repo_governor

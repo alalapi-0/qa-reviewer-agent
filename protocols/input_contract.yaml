@@ -1,0 +1,13 @@
+version: "0.1"
+required:
+  - task
+optional:
+  - context
+  - target_repo_path
+schema:
+  task:
+    type: string
+    description: User task description
+  context:
+    type: string
+    description: Additional context (README, tree, etc.)

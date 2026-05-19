@@ -1,0 +1,8 @@
+version: "0.1"
+format: markdown
+sections:
+  - 摘要
+  - 分析
+  - 建议与下一步
+  - 交接说明
+output_path: outputs/latest.md
